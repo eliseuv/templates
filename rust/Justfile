@@ -1,0 +1,32 @@
+default:
+    @just --list
+
+ci *steps:
+    cargo xtask ci {{ steps }}
+
+ci-fast *steps:
+    cargo xtask ci --fail-fast {{ steps }}
+
+ci-list:
+    cargo xtask list
+
+fmt:
+    cargo fmt --all
+
+fmt-check:
+    cargo xtask ci fmt
+
+check:
+    cargo xtask ci check
+
+clippy:
+    cargo xtask ci clippy
+
+test:
+    cargo xtask ci test doctest
+
+doc:
+    cargo xtask ci doc
+
+build:
+    cargo build --release --locked
