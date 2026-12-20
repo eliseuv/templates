@@ -5,14 +5,15 @@ Nix flake templates for new projects.
 ## Usage
 
 ```sh
-nix flake new -t ~/Projects/templates#<template> my-project
+nix flake new -t github:eliseuv/templates#<template> my-project
 cd my-project
 git init && git add -A
 direnv allow
 ```
 
 `git add` is required: a flake in a git repository only sees tracked files.
-`nix flake show ~/Projects/templates` lists the templates.
+`nix flake show github:eliseuv/templates` lists the templates. To use a local
+clone, replace `github:eliseuv/templates` with its path.
 
 ## Templates
 
@@ -50,4 +51,4 @@ Add a directory; `flake.nix` picks it up and uses its flake's `description`.
 - Only tracked files are copied: `.envrc` is gitignored, so force-add it
   (`git add -f <template>/.envrc`).
 - To test, generate a project from the working tree:
-  `nix flake new -t ~/Projects/templates#<template> /tmp/template-test`
+  `nix flake new -t .#<template> <dir>` from the repository root.
