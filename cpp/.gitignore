@@ -1,0 +1,11 @@
+# Nix / direnv
+.envrc
+.direnv/
+result
+result-*
+
+# Build artifacts
+build/
+*.o
+*.out
+compile_commands.json

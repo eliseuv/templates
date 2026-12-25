@@ -29,9 +29,20 @@
             # Language & LSP
             typescript
             typescript-language-server
+            vtsls
 
-            # Formatting
+            # HTML, CSS, JSON & ESLint LSPs
+            vscode-langservers-extracted
+
+            # Formatting & linting
             prettier
+            biome
+
+            # # Other package managers
+            # pnpm
+
+            # # Vue LSP
+            # vue-language-server
 
           ];
 

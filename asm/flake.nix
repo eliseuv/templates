@@ -26,6 +26,9 @@
             # Assembler
             nasm
 
+            # LSP
+            asm-lsp
+
             # Linker & object tools (ld, objdump, readelf, ...)
             binutils
 

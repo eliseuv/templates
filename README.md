@@ -21,7 +21,11 @@ clone, replace `github:eliseuv/templates` with its path.
 | --- | --- |
 | `rust` | Rust workspace: fenix toolchain, xtask CI, cargo-deny, just. Rename the `app` package in `Cargo.toml`, then `just ci`. |
 | `rust-shell` | Rust dev shell only |
+| `rust-wasm` | Rust dev shell with WebAssembly tools |
+| `rust-windows` | Rust dev shell that cross-compiles to Windows and runs under Wine |
 | `c` | C (clang) |
+| `cpp` | C++ (gcc) |
+| `fortran` | Fortran (gfortran) |
 | `asm` | x86_64 assembly (NASM) |
 | `go` | Go |
 | `zig` | Zig |
@@ -38,6 +42,8 @@ clone, replace `github:eliseuv/templates` with its path.
 | `python-ml-pytorch` | Python ML (PyTorch) |
 | `python-ml-tensorflow` | Python ML (TensorFlow) |
 | `web` | Node.js/npm |
+| `typst` | Typst |
+| `android` | Android (Kotlin): JDK and SDK |
 
 Every template except `rust` is just a dev shell: `flake.nix`, `.envrc` and
 `.gitignore`. Lock files are not included, so each project starts from

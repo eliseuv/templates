@@ -1,0 +1,10 @@
+# Nix / direnv
+.envrc
+.direnv/
+result
+result-*
+
+# Gradle
+.gradle/
+build/
+local.properties

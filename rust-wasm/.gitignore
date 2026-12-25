@@ -1,0 +1,11 @@
+# Nix / direnv
+.envrc
+.direnv/
+result
+result-*
+
+# Cargo
+/target
+
+# wasm-pack
+/pkg
