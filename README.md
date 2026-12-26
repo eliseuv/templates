@@ -19,7 +19,7 @@ clone, replace `github:eliseuv/templates` with its path.
 
 | template | contents |
 | --- | --- |
-| `rust` | Rust workspace: fenix toolchain, xtask CI, cargo-deny, just. Rename the `app` package in `Cargo.toml`, then `just ci`. |
+| `rust` | Rust workspace: fenix toolchain, xtask CI, cargo-deny, just. Rename the `app` package in `Cargo.toml` and `src/bin/app.rs`, then `just ci`. |
 | `rust-shell` | Rust dev shell only |
 | `rust-wasm` | Rust dev shell with WebAssembly tools |
 | `rust-windows` | Rust dev shell that cross-compiles to Windows and runs under Wine |

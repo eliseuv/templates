@@ -25,7 +25,7 @@
           rust = template "rust" // {
             description = "Rust workspace: fenix toolchain, xtask CI, cargo-deny, just";
             welcomeText = ''
-              Rename the `app` package in `Cargo.toml`, then run `direnv allow` and `just ci`.
+              Rename the `app` package in `Cargo.toml` and `src/bin/app.rs`, then run `direnv allow` and `just ci`.
             '';
           };
         };
